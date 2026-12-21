@@ -1,0 +1,6 @@
+# Personal saved prompts stay local
+library/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
