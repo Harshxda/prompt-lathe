@@ -1,5 +1,6 @@
-# Personal saved prompts stay local
+# Personal saved prompts and preferences stay local
 library/
+memory/
 
 # OS & editor files
 .DS_Store

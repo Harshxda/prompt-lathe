@@ -22,6 +22,7 @@ npx skills update
 2. **Rewrite Only / External Tool / Decompile & Debug:** Add `prompt only`, name another target tool (Cursor, Claude Code, Codex, ChatGPT, Midjourney, Sora, system prompt, etc.), or paste an existing prompt to simplify, fix, or port it.
 3. **Rate My Prompting:** Ask `Rate my prompting` or `How am I doing?` for a 5-dimension rubric score and concrete before/after rewrites.
 4. **Local Prompt Library:** Ask `Save this prompt`, `Open my prompt library`, `Use <prompt name>`, or `Delete <prompt name>`. Saved prompts live in `library/` (gitignored).
+5. **Personal Memory (optional):** Say `Remember that I prefer ...` or `Show my prompt profile` to keep a compact `memory/profile.md` (gitignored) of your default tools, style, and recurring prompting blind spots.
 
 ## Structure
 
@@ -30,6 +31,6 @@ prompt-perfect/
 ├── SKILL.md                  # Core workflows, intent scan, and rewriting rules
 ├── references/
 │   └── templates.md          # On-demand tool templates, decompiler, and debug matrix
-├── .gitignore                # Keeps personal library/ prompts out of Git
+├── .gitignore                # Keeps personal library/ and memory/ out of Git
 └── README.md
 ```
