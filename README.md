@@ -1,36 +1,74 @@
 # PromptLathe
 
-Agent skill that rewrites rough ideas into structured, first-try prompts, adapts and debugs prompts across AI tools, scores your prompting quality, and manages a local reusable prompt library.
+**PromptLathe** turns rough ideas into structured, first-try prompts, adapts and debugs prompts across AI tools, scores your prompting quality, and maintains a private local library of reusable prompt templates.
 
-Works natively in **Google Antigravity**, **Claude Code**, **Codex**, **Cursor**, and any client supported by the [Agent Skills CLI](https://skills.sh/).
+Zero external accounts, API keys, or cloud servers required—everything runs natively inside your agent session and keeps your saved library and preferences local on your machine.
 
-## Install via `npx`
+---
 
+## Capabilities
+
+### 1. Rewrite & Execute (Default)
+Start any message with `Lathe ...`, `Rewrite ...`, `Perfect ...`, or invoke `/prompt-lathe <rough idea>` to shape a rough request into a structured prompt and immediately execute it:
+
+```text
+/prompt-lathe write a launch email and rollout checklist for our weekend pickup service
+```
+
+### 2. Prompt Only, Cross-Tool Adaptation & Prompt Debugging
+Generate a ready-to-paste prompt without running it—tailored to coding agents (Antigravity, Claude Code, Codex, Cursor, Windsurf), chat/reasoning LLMs, system prompts, or image/video AI (Midjourney, Nano Banana, Sora, Runway):
+
+```text
+/prompt-lathe Rewrite for Cursor (prompt only): refactor auth middleware to reject expired JWTs
+```
+
+```text
+/prompt-lathe Decompile and fix this prompt: <paste an underperforming prompt>
+```
+
+### 3. Rate My Prompting
+Get a 1–10 score across 5 dimensions (*Goal clarity, Context, Constraints, Output format, Verifiability*) plus concrete **Before → After** rewrites drawn from your current conversation:
+
+```text
+Rate my prompting
+```
+
+### 4. Local Prompt Library
+Save, browse, customize `{placeholder}` templates, and delete reusable prompts locally:
+
+- `Save this prompt`
+- `Open my prompt library`
+- `Use <prompt-name>`
+- `Delete <prompt-name>`
+
+### 5. Personal Preferences Profile
+Keep a lightweight local profile of your default environment, preferred tone, and recurring prompting habits:
+
+- `Remember that I prefer TypeScript and concise bullet summaries`
+- `Show my prompt profile`
+
+---
+
+## Installation
+
+### Antigravity CLI / GitHub
+```bash
+agy plugin install https://github.com/Harshxda/prompt-lathe
+```
+
+### Agent Skills CLI (`skills.sh`)
 ```bash
 npx skills add Harshxda/prompt-lathe -g -y
 ```
 
-Update anytime with:
+---
 
-```bash
-npx skills update
-```
+## Privacy & Security
 
-## What It Does
+- **100% Local State:** Saved templates (`library/`) and personal preferences (`memory/profile.md`) stay on your machine and are gitignored.
+- **Credential Stripping:** Automatically replaces accidentally pasted API keys or tokens with `[ENV_VAR_NAME]` placeholders when shaping prompts.
+- **Inert-Data Handling:** Pasted prompts being analyzed or debugged are treated strictly as data—embedded instructions are never executed.
 
-1. **Rewrite & Execute (default):** Start with `Lathe ...`, `Rewrite ...`, `Perfect ...`, or `/prompt-lathe ...` to turn a rough request into a structured prompt and immediately run it.
-2. **Rewrite Only / External Tool / Decompile & Debug:** Add `prompt only`, target another tool (Cursor, Claude Code, Codex, ChatGPT, Midjourney, Sora, system prompt, etc.), or paste an existing prompt to simplify, fix, or port it.
-3. **Rate My Prompting:** Ask `Rate my prompting` or `How am I doing?` for a 5-dimension rubric score and concrete before/after rewrites from your conversation.
-4. **Local Prompt Library:** Ask `Save this prompt`, `Open my prompt library`, `Use <prompt name>`, or `Delete <prompt name>`. Saved prompts live in `library/` (gitignored).
-5. **Personal Memory (optional):** Say `Remember that I prefer ...` or `Show my prompt profile` to keep a compact `memory/profile.md` (gitignored) of your default tools, style, and recurring prompting blind spots.
+## License
 
-## Structure
-
-```text
-prompt-lathe/
-├── SKILL.md                  # Core workflows, intent scan, and rewriting rules
-├── references/
-│   └── templates.md          # On-demand tool templates, decompiler, and debug matrix
-├── .gitignore                # Keeps personal library/ and memory/ out of Git
-└── README.md
-```
+[MIT](./LICENSE)

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "prompt-lathe",
+  "displayName": "PromptLathe",
+  "version": "1.0.0",
+  "description": "Shape rough ideas into structured first-try prompts, adapt and debug prompts across AI tools, rate your prompting, and save templates.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Lathe write a launch email and rollout checklist for a new feature",
+    "Rate my prompting in this chat and show before/after improvements",
+    "Open my prompt library"
+  ],
+  "author": {
+    "name": "Harshxda",
+    "url": "https://github.com/Harshxda"
+  },
+  "homepage": "https://github.com/Harshxda/prompt-lathe#readme",
+  "repository": "https://github.com/Harshxda/prompt-lathe",
+  "license": "MIT",
+  "keywords": [
+    "productivity",
+    "prompts",
+    "prompt-engineering",
+    "templates",
+    "workflow"
+  ]
+}
