@@ -1,16 +1,16 @@
 ---
-name: prompt-perfect
+name: prompt-lathe
 description: >-
-  Rewrites, optimizes, adapts, rates, and manages prompts. Use when the user
-  starts with "Perfect..." or "Rewrite...", asks to improve, debug, or decompile
-  a prompt for Antigravity or another AI tool, asks to rate their prompting,
-  asks to remember prompting preferences, or asks to save, browse, customize, or
-  delete prompts in their local library.
+  Shapes, optimizes, adapts, rates, and manages prompts. Use when the user
+  starts with "Lathe...", "Rewrite...", or "Perfect...", asks to improve, debug,
+  or decompile a prompt for Antigravity or another AI tool, asks to rate their
+  prompting, asks to remember prompting preferences, or asks to save, browse,
+  customize, or delete prompts in their local library.
 ---
 
-# Prompt Perfect
+# PromptLathe
 
-Turn rough ideas into crisp, first-try prompts, adapt prompts across AI tools, rate prompting quality, and manage a local reusable prompt library.
+Shape rough ideas into crisp, first-try prompts, adapt prompts across AI tools, rate prompting quality, and manage a local reusable prompt library.
 
 ## Workflows
 
@@ -18,13 +18,13 @@ Choose the branch that matches the user's request.
 
 ### 1. Rewrite & Execute (Default)
 
-**Trigger:** User starts with `Perfect...`, `Rewrite...`, or invokes `/prompt-perfect <rough prompt>` without naming an external tool or saying "prompt only".
+**Trigger:** User starts with `Lathe...`, `Rewrite...`, `Perfect...`, or invokes `/prompt-lathe <rough prompt>` without naming an external tool or saying "prompt only".
 
 1. If `memory/profile.md` exists inside this skill's directory, read it silently to apply standing user defaults (skip if absent).
 2. Run the **Intent Scan** and **Rewriting Rules** below silently. Ask at most 3 clarifying questions *only* when a missing critical detail would force a wrong rewrite.
-3. Output the perfected prompt in a single fenced block, followed by one concise line:
+3. Output the shaped prompt in a single fenced block, followed by one concise line:
    `Optimized: <what was clarified, scoped, or structured>`
-4. **Immediately execute/answer the perfected prompt** in the same response, unless execution requires destructive actions, missing user inputs, or explicit approval.
+4. **Immediately execute/answer the shaped prompt** in the same response, unless execution requires destructive actions, missing user inputs, or explicit approval.
 
 ### 2. Rewrite Only, External Tool, Decompile, or Debug
 
@@ -107,7 +107,7 @@ Silently check these 9 dimensions before writing. Only ask clarifying questions 
 
 ### Pre-Delivery Check
 
-Before outputting any perfected prompt, confirm:
+Before outputting any shaped prompt, confirm:
 1. Target tool and format match the request.
 2. Core goal and hard constraints sit near the top.
 3. Vague verbs and fuzzy adjectives (`"better"`, `"professional"`) are replaced with concrete, checkable specs.

@@ -1,4 +1,4 @@
-# Prompt Perfect — Templates & Debugging Reference
+# PromptLathe — Templates & Debugging Reference
 
 Load this file only for Branch 2 (external tools, system prompts, prompt decompilation, or debugging a failing prompt).
 
