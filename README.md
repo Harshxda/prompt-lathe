@@ -16,7 +16,7 @@ Start any message with `Lathe ...`, `Rewrite ...`, `Perfect ...`, or invoke `/pr
 ```
 
 ### 2. Prompt Only, Cross-Tool Adaptation & Prompt Debugging
-Generate a ready-to-paste prompt without running it—tailored to coding agents (Antigravity, Claude Code, Codex, Cursor, Windsurf), chat/reasoning LLMs, system prompts, or image/video AI (Midjourney, Nano Banana, Sora, Runway):
+Generate a ready-to-paste prompt without running it, tailored to coding agents (Antigravity, Claude Code, Codex, Cursor, Windsurf), chat/reasoning LLMs, system prompts, or image/video AI (Midjourney, Nano Banana, Sora, Runway):
 
 ```text
 /prompt-lathe Rewrite for Cursor (prompt only): refactor auth middleware to reject expired JWTs
