@@ -2,7 +2,7 @@
 
 **PromptLathe** turns rough ideas into structured, first-try prompts, adapts and debugs prompts across AI tools, scores your prompting quality, and maintains a private local library of reusable prompt templates.
 
-Zero external accounts, API keys, or cloud servers required—everything runs natively inside your agent session and keeps your saved library and preferences local on your machine.
+Zero external accounts, API keys, or cloud servers required, everything runs natively inside your agent session and keeps your saved library and preferences local on your machine.
 
 ---
 
