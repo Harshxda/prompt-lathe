@@ -2,11 +2,12 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "prompt-lathe",
   "displayName": "PromptLathe",
-  "version": "1.0.0",
-  "description": "Shape rough ideas into structured first-try prompts, adapt and debug prompts across AI tools, rate your prompting, and save templates.",
+  "version": "1.1.0",
+  "description": "Shape rough ideas into workspace-grounded prompts, distill messy context and session handoffs, repair failed runs, rate prompting, and manage local templates.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Lathe write a launch email and rollout checklist for a new feature",
+    "Lathe handoff",
     "Rate my prompting in this chat and show before/after improvements",
     "Open my prompt library"
   ],
@@ -21,6 +22,7 @@
     "productivity",
     "prompts",
     "prompt-engineering",
+    "context-engineering",
     "templates",
     "workflow"
   ]

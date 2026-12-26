@@ -1,4 +1,5 @@
 # Personal saved prompts and preferences stay local
+.prompt-lathe/
 skills/*/library/
 skills/*/memory/
 library/
